@@ -2,13 +2,13 @@ import argparse
 import numpy as np
 from PIL import Image
 import sys
-import pkg_resources
+from importlib.metadata import version
 import os
-import openvino.runtime as ov
+import openvino as ov
 
 # First, let's check what version we have
 try:
-    ov_genai_version = pkg_resources.get_distribution("openvino-genai").version
+    ov_genai_version = version("openvino-genai")
     print(f"Using openvino-genai version: {ov_genai_version}")
 except:
     print("Could not determine openvino-genai version")

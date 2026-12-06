@@ -172,7 +172,7 @@ class FineTunedGenerator:
         
         if style_image is not None and self.has_img2img:
             # Use img2img pipeline with style image
-            import openvino.runtime as ov
+            import openvino as ov
             
             # Resize style image to match output dimensions
             style_pil = Image.fromarray(style_image)
